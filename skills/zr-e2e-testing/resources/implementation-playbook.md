@@ -474,9 +474,9 @@ test('form is accessible', async ({ page }) => {
 cy.get('.btn.btn-primary.submit-button').click();
 cy.get('div > form > div:nth-child(2) > input').type('text');
 
-// [GOOD] Good selectors
-cy.getByRole('button', { name: 'Submit' }).click();
-cy.getByLabel('Email address').type('user@example.com');
+// [GOOD] Good selectors (requires @testing-library/cypress; Playwright uses page.getByRole/getByLabel)
+cy.findByRole('button', { name: 'Submit' }).click();
+cy.findByLabelText('Email address').type('user@example.com');
 cy.get('[data-testid="email-input"]').type('user@example.com');
 ```
 

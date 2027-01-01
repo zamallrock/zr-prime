@@ -478,8 +478,8 @@ afterEach(() => {
 3. **Read Error Messages**: They're usually helpful
 4. **Check Recent Changes**: Most bugs are recent
 5. **Use Version Control**: Git bisect, blame, history
-7. **Document Findings**: Help future you
-8. **Fix Root Cause**: Not just symptoms
+6. **Document Findings**: Help future you
+7. **Fix Root Cause**: Not just symptoms
 
 ## Common Debugging Mistakes
 
