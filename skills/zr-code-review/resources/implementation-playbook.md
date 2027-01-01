@@ -219,9 +219,7 @@ Use labels to indicate priority:
 [blocking] - Must fix before merge
 [important] - Should fix, discuss if disagree
 [nit] - Nice to have, not blocking
-[suggestion] - Alternative approach to consider
-[learning] - Educational comment, no action needed
-[praise] [praise] - Good work, keep it up!
+[question] - Clarification needed on intent or tradeoff
 
 Example:
 "[blocking] This SQL query is vulnerable to injection.
@@ -229,7 +227,7 @@ Example:
 
 "[nit] Consider renaming `data` to `userData` for clarity."
 
-"[praise] [praise] Excellent test coverage! This will catch edge cases."
+"[question] Should empty input return an empty list or an error?"
 ```
 
 ## Language-Specific Patterns
@@ -507,24 +505,25 @@ When author disagrees with your feedback:
 
 ```markdown
 ## Summary
-[Brief overview of what was reviewed]
+[Brief overview of what was reviewed and overall risk]
 
-## Strengths
-- [What was done well]
-- [Good patterns or approaches]
+## Findings
 
-## Required Changes
-[Blocking issue 1]
-[Blocking issue 2]
+### [blocking]
+- `file:line`: [Defect, impact, and concrete fix] (or "None found.")
 
-## Suggestions
-[Improvement 1]
-[Improvement 2]
+### [important]
+- `file:line`: [Issue, impact, and suggested fix]
 
-## Questions
-[question] [Clarification needed on X]
-[question] [Alternative approach consideration]
+### [nit]
+- `file:line`: [Optional clarity improvement]
+
+### [question]
+- `file:line`: [Clarification needed on X]
+
+## Test and Verification Notes
+- [Checks present, missing, or unverified]
 
 ## Verdict
-[GOOD] Approve after addressing required changes
+Approve | Comment | Request Changes
 ```

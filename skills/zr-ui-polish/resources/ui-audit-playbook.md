@@ -306,7 +306,6 @@ Run this zero-dependency script against any static folder to capture desktop (`1
 ```python
 #!/usr/bin/env python3
 """Serve a static folder on 127.0.0.1:0 and capture desktop/mobile screenshots."""
-import functools
 import http.server
 import pathlib
 import shutil
@@ -341,7 +340,6 @@ def capture(url: str, out_png: pathlib.Path, width: int, height: int) -> None:
 
 def serve_and_capture(doc_root: pathlib.Path, out_dir: pathlib.Path, rel_path: str = "index.html") -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
-    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(doc_root))
 
     class QuietHandler(http.server.SimpleHTTPRequestHandler):
         def __init__(self, *args, **kwargs):
