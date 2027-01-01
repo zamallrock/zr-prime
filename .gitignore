@@ -1,0 +1,17 @@
+.env
+.env.*
+.netrc
+hosts.yml
+.local-secrets
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.pass
+.DS_Store
+Thumbs.db
+__pycache__/
+*.tmp
+*.bak
